@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "API fake para busca de CRM de médicos",
   "scripts": {
-    "start": "json-server --watch db.json --port 3000"
+"scripts": {
+  "start": "json-server --watch db.json --port $PORT"
+}
   },
   "dependencies": {
     "json-server": "^0.17.4"
