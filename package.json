@@ -2,7 +2,6 @@
   "name": "api_fake_crm",
   "version": "1.0.0",
   "description": "API fake para busca de CRM de médicos",
-  "main": "index.js",
   "scripts": {
     "start": "json-server --watch db.json --port 3000"
   },
